@@ -103,7 +103,7 @@ pip install -r requirements.txt
 ### 2. Lancer l'IHM de supervision temps réel (Streamlit)
 
 ```bash
-streamlit run src/app_streamlit.py
+python -m streamlit run src/app_streamlit.py
 ```
 
 ### 3. Tester l'interface de simulation d'automatisme Beckhoff (ADS / Mock PLC)
