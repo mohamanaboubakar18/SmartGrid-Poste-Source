@@ -36,8 +36,7 @@ L'outil simule en temps réel le comportement de **postes sources HT/BT**, antic
 
 ```text
 Simulateur-Smart-Grid/
-├── .github/workflows/
-│   └── tests.yml                     # Pipeline CI/CD d'exécution automatique des tests unitaires
+│   
 ├── data/
 │   ├── postes_sources.json           # Topologie et caractéristiques nominales des postes HT/BT
 │   ├── historique_pannes.csv         # Journal d'événements et défauts réseaux
@@ -55,11 +54,8 @@ Simulateur-Smart-Grid/
 │   ├── app_streamlit.py              # IHM Web interactive de supervision temps réel (SCADA)
 │   ├── interface_automate_plc.py     # Gestionnaire d'interface de simulation Beckhoff ADS (pyads)
 │   ├── main_temps_reel.py            # Boucle d'acquisition et de décision temps réel (Console)
-│   ├── main.py                       # Script d'exécution standard et génération de bilans
+│   ├── main_temps_reel.py            # Script d'exécution standard et génération de bilans
 │   └── visualisation.py              # Génération automatisée des graphiques statiques (.png)
-├── tests/
-│   └── pytest.ini                    # Configuration des tests de validation logicielle
-├── .gitignore
 ├── requirements.txt                  # Dépendances Python (numpy, pandas, scikit-learn, streamlit, pyads)
 └── README.md
 ```
